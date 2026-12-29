@@ -38,6 +38,99 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "1930-farmhouse-8-7-acres-rantoul-ks-2403-vermont-rd",
+    title: "A 1930 Farmhouse on 8.7 Creekside Acres Near Rantoul, Kansas",
+    excerpt: "4-bed, 2-bath 1930 farmhouse on 8.7 acres with a creek on three sides near Rantoul, KS. Outbuildings, full basement, detached garage. $299,000.",
+    coverImage: "/images/blog/rantoul-farmhouse-front.jpg",
+    date: "December 29, 2026",
+    author: {
+      name: "Jenna Pearce",
+      role: "Broker | Founder",
+      image: "/agents/jenna_v2.jpg",
+      slug: "jenna-pearce",
+    },
+    readTime: "2 min read",
+    tags: ["Featured Listings", "Rantoul, KS", "Acreage"],
+    content: [
+      {
+        type: "paragraph",
+        text: "This farmhouse needs updating. If that sentence made you lean in, keep reading.",
+      },
+      {
+        type: "paragraph",
+        text: "2403 Vermont Road is a two-story home built in 1930, set on 8.7 treed acres with a creek wrapping around three sides. It is listed at $299,000.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The house",
+      },
+      {
+        type: "paragraph",
+        text: "There are four bedrooms and two full baths in 1,466 square feet. The primary bedroom is on the main level, along with the living room, formal dining room, kitchen and a mud and utility room. The other three bedrooms and a full bath are upstairs.",
+      },
+      {
+        type: "paragraph",
+        text: "Older details are still here, including wood floors, wood windows and a wood-burning fireplace in the living room. The home also has central air and natural gas heat. The full basement can be reached from inside the house or through a cellar entrance.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/rantoul-farmhouse-porch.jpg",
+        alt: "Front porch and exterior of the 1930 two-story farmhouse at 2403 Vermont Road near Rantoul, Kansas",
+        caption: "Covered front porch, mature shade trees, and detached garage at 2403 Vermont Road.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The land and outbuildings",
+      },
+      {
+        type: "paragraph",
+        text: "Multiple outbuildings give you space for equipment, animals, a shop or hobbies. There is also a detached three-car garage. The trees and the creek give the place a tucked-away feel.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/rantoul-farmhouse-aerial.jpg",
+        alt: "Highlighted aerial view of the 8.7 treed acres, outbuildings, and creek treeline at 2403 Vermont Road near Rantoul, KS",
+        caption: "Aerial view highlighting the 8.7 treed acres tucked along the creek treeline.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What to know up front",
+      },
+      {
+        type: "list",
+        items: [
+          "Flood plain: The property is listed as being in a flood plain. Look at the flood map and get an insurance quote before you make an offer. Ask how the mapped area sits relative to the house and outbuildings.",
+          "Condition: Budget for updates, and get a thorough inspection.",
+          "Utilities: Rural water and a septic system.",
+          "Schools: Central Heights district.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Who should come look",
+      },
+      {
+        type: "paragraph",
+        text: "This one suits a buyer who wants acreage and outbuildings, and who sees a project as a reason to buy. Showings are by appointment.",
+      },
+      {
+        type: "contact",
+        name: "Jenna Pearce, Grit Real Estate LLC",
+        phone: "785-218-8577",
+        email: "RealEstateGrit@gmail.com",
+        mls: "2652257",
+      },
+      {
+        type: "disclaimer",
+        text: "Price and availability may change. Buyer to verify all information, including acreage, property lines, square footage, flood status and zoning.",
+      },
+    ],
+  },
+  {
     slug: "10-acres-western-johnson-county-151st-evening-star",
     title: "10 Acres in Western Johnson County With a Pond, a Horse Barn and Room to Build",
     excerpt: "Build on about 10 acres at 151st St and Evening Star Rd in Johnson County, KS. Pond, natural spring and four-stall horse barn. $320,000.",
