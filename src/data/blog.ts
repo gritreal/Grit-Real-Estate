@@ -1,8 +1,13 @@
 export interface BlogBlock {
-  type: "paragraph" | "heading" | "list";
+  type: "paragraph" | "heading" | "list" | "table" | "contact" | "disclaimer";
   text?: string;
   level?: 2 | 3;
   items?: string[];
+  headers?: string[];
+  rows?: string[][];
+  name?: string;
+  phone?: string;
+  email?: string;
 }
 
 export interface BlogPost {
@@ -23,6 +28,109 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "overbrook-farmhouse-5-acres-or-10",
+    title: "One Overbrook Farmhouse, Two Ways to Buy It: 5 Acres or 10",
+    excerpt: "Choose 5 or 10 acres with this 3-bedroom farmhouse and barn five minutes from Overbrook, KS. From $210,000.",
+    coverImage: "/images/blog/overbrook-farmhouse.jpg",
+    date: "December 29, 2026",
+    author: {
+      name: "Jenna Pearce",
+      role: "Broker | Founder",
+      image: "/agents/jenna_v2.jpg",
+      slug: "jenna-pearce",
+    },
+    readTime: "2 min read",
+    tags: ["Featured Listings", "Overbrook, KS", "Acreage"],
+    content: [
+      {
+        type: "paragraph",
+        text: "How much land do you actually want to mow, fence and feed? At 190 N 300 Road, you get to decide.",
+      },
+      {
+        type: "paragraph",
+        text: "The same three-bedroom farmhouse and barn are offered with your choice of acreage:",
+      },
+      {
+        type: "table",
+        headers: ["Option", "Acreage", "Price", "MLS#"],
+        rows: [
+          ["Smaller tract", "About 5 acres", "$210,000", "2650513"],
+          ["Larger tract", "About 10 acres", "$275,000", "2652587"],
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The house",
+      },
+      {
+        type: "paragraph",
+        text: "The two-story home is more than 100 years old and has 1,347 square feet, three bedrooms and one full bath. It has vinyl siding, a composition roof, central air and a stone cellar with an inside entrance.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The barn and land",
+      },
+      {
+        type: "paragraph",
+        text: "Bring your animals. The barn is ready for livestock, equipment or storage, and there is open ground to garden, roam or start a project. It could work as a hobby farm or a horse property.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Which option fits?",
+      },
+      {
+        type: "paragraph",
+        text: "Five acres may be plenty for a garden, a few animals and some elbow room, at the lower price. Ten gives you about twice the ground for animals and projects. Walk both before you choose.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What to know",
+      },
+      {
+        type: "list",
+        items: [
+          "Survey: Final acreage for either option will be set by a legal survey.",
+          "Taxes: The current figure will be adjusted once the tract is split, so ask before you budget.",
+          "Utilities: Rural water and a septic system.",
+          "Flood plain: Listed as not in a flood plain.",
+          "HOA dues: None.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The location",
+      },
+      {
+        type: "paragraph",
+        text: "The property is about five minutes east of Overbrook, with easy highway access for commuting to Topeka, Lawrence, Ottawa or the Kansas City metro.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Schedule a showing",
+      },
+      {
+        type: "paragraph",
+        text: "Showings are by appointment. Ask to see where the 5-acre and 10-acre lines are expected to fall.",
+      },
+      {
+        type: "contact",
+        name: "Jenna Pearce, Grit Real Estate LLC",
+        phone: "785-218-8577",
+        email: "RealEstateGrit@gmail.com",
+      },
+      {
+        type: "disclaimer",
+        text: "Price and availability may change. Buyer to verify all information, including acreage, property lines, square footage, taxes, zoning and restrictions.",
+      },
+    ],
+  },
   {
     slug: "5-tips-for-first-time-homebuyers-in-kansas-city",
     title: "5 Tips for First-Time Homebuyers in Kansas City",

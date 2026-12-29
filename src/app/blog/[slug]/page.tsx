@@ -1,8 +1,11 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, Calendar, Clock, BookOpen } from "lucide-react";
 import { blogPosts } from "@/data/blog";
+
+const SITE_URL = "https://www.grit-real-estate.com";
 
 export function generateStaticParams() {
   return blogPosts.map((post) => ({
@@ -12,6 +15,42 @@ export function generateStaticParams() {
 
 interface PageProps {
   params: Promise<{ slug: string }>;
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const post = blogPosts.find((p) => p.slug === slug);
+
+  if (!post) {
+    return {};
+  }
+
+  const imageUrl = post.coverImage.startsWith("http")
+    ? post.coverImage
+    : `${SITE_URL}${post.coverImage}`;
+
+  return {
+    title: `${post.title} | Grit Real Estate`,
+    description: post.excerpt,
+    openGraph: {
+      title: post.title,
+      description: post.excerpt,
+      url: `${SITE_URL}/blog/${post.slug}`,
+      type: "article",
+      images: [
+        {
+          url: imageUrl,
+          alt: post.title,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: post.title,
+      description: post.excerpt,
+      images: [imageUrl],
+    },
+  };
 }
 
 export default async function BlogPostPage({ params }: PageProps) {
@@ -131,10 +170,113 @@ export default async function BlogPostPage({ params }: PageProps) {
                       key={index}
                       className="list-disc pl-6 space-y-3 text-brand-text/80 dark:text-brand-white/80 text-lg my-6"
                     >
-                      {block.items?.map((item, itemIdx) => (
-                        <li key={itemIdx}>{item}</li>
-                      ))}
+                      {block.items?.map((item, itemIdx) => {
+                        const colonIndex = item.indexOf(":");
+                        const hasLabel = colonIndex > 0 && colonIndex <= 30;
+                        return (
+                          <li key={itemIdx}>
+                            {hasLabel ? (
+                              <>
+                                <strong className="font-semibold text-brand-primary dark:text-white">
+                                  {item.slice(0, colonIndex + 1)}
+                                </strong>
+                                {item.slice(colonIndex + 1)}
+                              </>
+                            ) : (
+                              item
+                            )}
+                          </li>
+                        );
+                      })}
                     </ul>
+                  );
+                case "table":
+                  return (
+                    <div
+                      key={index}
+                      className="my-8 overflow-x-auto rounded-2xl border border-brand-bg dark:border-brand-secondary/20"
+                    >
+                      <table className="w-full text-left border-collapse">
+                        {block.headers && (
+                          <thead>
+                            <tr className="bg-brand-bg/70 dark:bg-brand-secondary/15 border-b border-brand-bg dark:border-brand-secondary/20">
+                              {block.headers.map((header, headerIdx) => (
+                                <th
+                                  key={headerIdx}
+                                  className="py-3.5 px-5 text-sm font-bold uppercase tracking-wider text-brand-primary dark:text-[#C9A227]"
+                                >
+                                  {header}
+                                </th>
+                              ))}
+                            </tr>
+                          </thead>
+                        )}
+                        <tbody className="divide-y divide-brand-bg dark:divide-brand-secondary/15">
+                          {block.rows?.map((row, rowIdx) => (
+                            <tr
+                              key={rowIdx}
+                              className="bg-white dark:bg-brand-primary/20"
+                            >
+                              {row.map((cell, cellIdx) => (
+                                <td
+                                  key={cellIdx}
+                                  className={`py-4 px-5 text-base ${
+                                    cellIdx === 0
+                                      ? "font-semibold text-brand-primary dark:text-white"
+                                      : "text-brand-text/80 dark:text-brand-white/80"
+                                  }`}
+                                >
+                                  {cell}
+                                </td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  );
+                case "contact":
+                  return (
+                    <div
+                      key={index}
+                      className="my-6 p-5 rounded-2xl bg-brand-bg/60 dark:bg-brand-primary/50 border border-brand-bg dark:border-brand-secondary/20 text-base"
+                    >
+                      {block.name && (
+                        <p className="font-bold text-brand-primary dark:text-white">
+                          {block.name}
+                        </p>
+                      )}
+                      <p className="text-brand-text/80 dark:text-white/80 mt-1 flex flex-wrap items-center gap-x-2 gap-y-1">
+                        {block.phone && (
+                          <a
+                            href={`tel:${block.phone.replace(/[^0-9]/g, "")}`}
+                            className="font-semibold text-brand-primary dark:text-[#C9A227] hover:underline"
+                          >
+                            {block.phone}
+                          </a>
+                        )}
+                        {block.phone && block.email && (
+                          <span className="text-brand-text/40 dark:text-white/40">|</span>
+                        )}
+                        {block.email && (
+                          <a
+                            href={`mailto:${block.email}`}
+                            className="font-semibold text-brand-primary dark:text-[#C9A227] hover:underline"
+                          >
+                            {block.email}
+                          </a>
+                        )}
+                      </p>
+                    </div>
+                  );
+                case "disclaimer":
+                  return (
+                    <p
+                      key={index}
+                      className="text-sm italic text-brand-text/60 dark:text-white/60 leading-relaxed pt-2"
+                    >
+                      {block.text}
+                    </p>
                   );
                 default:
                   return null;
