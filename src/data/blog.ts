@@ -38,6 +38,143 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "45-acres-overbrook-ks-s-ranter-rd",
+    title: "45 Acres Near Overbrook, Kansas: Crop Ground, Timber and a Rocky-Bottom Creek",
+    excerpt: "45.41 acres on S Ranter Road near Overbrook, KS, with crop ground, mature timber, a creek and a water meter on site. $380,000.",
+    coverImage: "/images/blog/overbrook-45-acres-overview.jpg",
+    date: "December 29, 2026",
+    author: {
+      name: "Jenna Pearce",
+      role: "Broker | Founder",
+      image: "/agents/jenna_v2.jpg",
+      slug: "jenna-pearce",
+    },
+    readTime: "2 min read",
+    tags: ["Featured Listings", "Overbrook, KS", "Land & Acreage"],
+    content: [
+      {
+        type: "paragraph",
+        text: "Most farm ground gives you a field. This tract gives you a field, a timbered edge and a creek with a rocky bottom.",
+      },
+      {
+        type: "paragraph",
+        text: "The property covers 45.41 acres along S Ranter Road near Overbrook. It is listed at $380,000, or roughly $8,400 an acre.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The land",
+      },
+      {
+        type: "paragraph",
+        text: "Open crop ground makes up the working part of the tract, with a winding grassed waterway running through it. Mature timber and wooded cover line the field edges, which adds appeal for wildlife watching and recreation. The views are rolling and rural, and the evening skies are worth staying for.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/overbrook-45-acres-creek.jpg",
+        alt: "Rocky-bottom creek flowing beneath mature timber on the 45.41-acre tract along S Ranter Road near Overbrook, KS",
+        caption: "Rocky-bottom creek bordered by mature trees along the edge of the tract.",
+      },
+      {
+        type: "gallery",
+        images: [
+          {
+            src: "/images/blog/overbrook-45-acres-cropland.jpg",
+            alt: "Aerial view of the open crop ground, grassed waterway, and S Ranter Road frontage near Overbrook, Kansas",
+            caption: "Open crop ground with a winding grassed waterway and gravel road frontage.",
+          },
+          {
+            src: "/images/blog/overbrook-45-acres-timber-creek.jpg",
+            alt: "Top-down aerial showing crop ground meeting mature timber and creek cover on the 45.41-acre parcel",
+            caption: "Mature timber and creek cover bordering the working crop ground.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Three ways to look at it",
+      },
+      {
+        type: "list",
+        items: [
+          "Farm it: Add crop ground to an operation you already run.",
+          "Hold it: Own land that is in agricultural use today.",
+          "Explore building: Look into a place in the country, once you have confirmed with the county that the tract qualifies.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What is already there",
+      },
+      {
+        type: "list",
+        items: [
+          "Water: A rural water meter is on the property.",
+          "Power: Overhead lines run along the road.",
+          "Road: Gravel frontage, publicly maintained.",
+          "Flood plain: Listed as not in a flood plain.",
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          {
+            src: "/images/blog/overbrook-45-acres-field.jpg",
+            alt: "Open crop ground looking toward overhead power lines along S Ranter Road under an evening sky",
+            caption: "Open farm ground with overhead power lines running along S Ranter Road.",
+          },
+          {
+            src: "/images/blog/overbrook-45-acres-road-frontage.jpg",
+            alt: "Gravel road frontage and rural fence line along S Ranter Road at sunset near Overbrook, KS",
+            caption: "Publicly maintained gravel road frontage and golden-hour Kansas views.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What to check before you buy",
+      },
+      {
+        type: "list",
+        items: [
+          "Building: The land is zoned agricultural. Ask the county about building eligibility before you plan a home.",
+          "Sewer: There is no sewer service, so a home would need a private system.",
+          "Electric: Ask the utility what it would cost to bring service in from the road.",
+          "Crops: Ask about any current farm lease, and who has the right to harvest what is planted.",
+          "Taxes: Listed at $3,633 a year.",
+          "Financing: The seller will consider cash, conventional or private financing.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The tract is offered as one complete parcel.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Walk it in person",
+      },
+      {
+        type: "paragraph",
+        text: "A creek and a timber line are hard to judge from an aerial photo. Call before you visit, and I will help you find the property.",
+      },
+      {
+        type: "contact",
+        name: "Jenna Pearce, Grit Real Estate LLC",
+        phone: "785-218-8577",
+        email: "RealEstateGrit@gmail.com",
+        mls: "2655783",
+      },
+      {
+        type: "disclaimer",
+        text: "Price and availability may change. Buyer to verify all information, including acreage, property lines, utilities, zoning and building eligibility.",
+      },
+    ],
+  },
+  {
     slug: "1905-two-story-downtown-garnett-ks-601-e-4th-ave",
     title: "A 1905 Two-Story on a Corner Lot Near Downtown Garnett",
     excerpt: "Updated 1905 two-story in Garnett, KS with 3 beds, 2 baths, upstairs laundry and a detached two-car garage on a corner lot. $160,000.",
