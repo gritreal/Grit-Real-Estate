@@ -20,7 +20,7 @@ She’s built her business the same way she lives her life: with grit, faith, an
         name: "Megan Reuter",
         title: "Realtor",
         location: "Missouri",
-        phone: "660-570-6693",
+        phone: "660-653-5495",
         email: "mreuter.grit@gmail.com",
         image: "/agents/megan_v2.jpg",
         bio: `Megan Reuter is a dedicated real estate agent with Grit Real Estate, proudly serving clients out of the Missouri office. Known for her reliability, attention to detail, and client-first mindset, Megan is committed to making every transaction as smooth and successful as possible.
@@ -56,31 +56,6 @@ Known for her attention to detail and clear communication, Pamela is committed t
         experience: "5+ Years"
     },
     {
-        slug: "julia-lyashevskiy",
-        name: "Julia Lyashevskiy",
-        title: "Realtor",
-        location: "KC Metro",
-        phone: "916-619-2594",
-        email: "julialyash.grit@gmail.com",
-        image: "/agents/julia_v2.jpg",
-        bio: `Julia Lyashevskiy is a dedicated real estate professional with Grit Real Estate, committed to providing hardworking folks in Kansas and Missouri with expert guidance and integrity.`,
-        specialties: ["Residential Sales"],
-        experience: "5+ Years"
-    },
-    {
-        slug: "rachel-rolfe",
-        name: "Rachel Rolfe",
-        title: "Realtor",
-        location: "Kansas",
-        phone: "913-513-2756",
-        email: "rrolfe.grit@gmail.com",
-        image: "/agents/rachel_v2.jpg",
-        bio: `Rachel Rolfe is a dedicated real estate professional with Grit Real Estate, committed to providing hardworking folks in Kansas and Missouri with expert guidance and integrity.`,
-        specialties: ["Residential Sales"],
-        experience: "5+ Years"
-    },
-
-    {
         slug: "lindsey-good",
         name: "Lindsey Good",
         title: "Associate",
@@ -91,6 +66,5 @@ Known for her attention to detail and clear communication, Pamela is committed t
         bio: `Lindsey Good is a dedicated real estate professional with Grit Real Estate, committed to providing hardworking folks in Kansas and Missouri with expert guidance and integrity.`,
         specialties: ["Residential Sales"],
         experience: "5+ Years"
-    },
-
+    }
 ];
