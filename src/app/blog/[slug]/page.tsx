@@ -235,6 +235,25 @@ export default async function BlogPostPage({ params }: PageProps) {
                       </table>
                     </div>
                   );
+                case "image":
+                  if (!block.src) return null;
+                  return (
+                    <figure key={index} className="my-8">
+                      <div className="relative w-full aspect-[16/10] rounded-2xl overflow-hidden shadow-md border border-brand-bg dark:border-brand-secondary/15">
+                        <Image
+                          src={block.src}
+                          alt={block.alt || post.title}
+                          fill
+                          className="object-cover"
+                        />
+                      </div>
+                      {block.caption && (
+                        <figcaption className="mt-3 text-sm text-center text-brand-text/60 dark:text-white/60">
+                          {block.caption}
+                        </figcaption>
+                      )}
+                    </figure>
+                  );
                 case "contact":
                   return (
                     <div
@@ -267,6 +286,11 @@ export default async function BlogPostPage({ params }: PageProps) {
                           </a>
                         )}
                       </p>
+                      {block.mls && (
+                        <p className="text-sm text-brand-text/70 dark:text-white/70 mt-1">
+                          MLS# {block.mls}
+                        </p>
+                      )}
                     </div>
                   );
                 case "disclaimer":

@@ -1,13 +1,17 @@
 export interface BlogBlock {
-  type: "paragraph" | "heading" | "list" | "table" | "contact" | "disclaimer";
+  type: "paragraph" | "heading" | "list" | "table" | "image" | "contact" | "disclaimer";
   text?: string;
   level?: 2 | 3;
   items?: string[];
   headers?: string[];
   rows?: string[][];
+  src?: string;
+  alt?: string;
+  caption?: string;
   name?: string;
   phone?: string;
   email?: string;
+  mls?: string;
 }
 
 export interface BlogPost {
@@ -28,6 +32,119 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "updated-ottawa-triplex-417-w-2nd-st",
+    title: "An Updated Ottawa Triplex: Rent All Three Units, or Live in One",
+    excerpt: "Updated triplex at 417 W 2nd St in Ottawa, KS. One 3-bed unit, two 1-bed units, shared laundry and a corner lot. $242,000.",
+    coverImage: "/images/blog/ottawa-triplex-exterior.jpg",
+    date: "December 29, 2026",
+    author: {
+      name: "Jenna Pearce",
+      role: "Broker | Founder",
+      image: "/agents/jenna_v2.jpg",
+      slug: "jenna-pearce",
+    },
+    readTime: "2 min read",
+    tags: ["Featured Listings", "Ottawa, KS", "Multi-Family"],
+    content: [
+      {
+        type: "paragraph",
+        text: "One building, three apartments and two ways to use it. Rent every unit, or live in one and let the other two help with the costs.",
+      },
+      {
+        type: "paragraph",
+        text: "417 W 2nd Street is a two-story triplex in Ottawa, built in 1900 and updated inside. It has 2,600 finished square feet and is listed at $242,000.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The units",
+      },
+      {
+        type: "table",
+        headers: ["Unit", "Bedrooms", "Baths"],
+        rows: [
+          ["Apartment A", "3", "2"],
+          ["Apartment B", "1", "1"],
+          ["Apartment C", "1", "1"],
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What has been updated",
+      },
+      {
+        type: "list",
+        items: [
+          "Luxury vinyl plank flooring",
+          "Kitchens with shaker-style cabinetry",
+          "Refreshed bathrooms",
+          "Fresh paint and modern fixtures",
+        ],
+      },
+      {
+        type: "image",
+        src: "/images/blog/ottawa-triplex-interior.jpg",
+        alt: "Updated interior of 417 W 2nd Street triplex showing luxury vinyl plank flooring and kitchen with shaker-style cabinetry",
+        caption: "Updated interior featuring luxury vinyl plank flooring, fresh paint, and shaker-style cabinetry.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The building and lot",
+      },
+      {
+        type: "paragraph",
+        text: "The home still has its curb appeal, with a wraparound porch on a corner lot of about a quarter acre. Vinyl siding keeps exterior upkeep low. There is off-street parking and a shared on-site laundry.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What to know",
+      },
+      {
+        type: "list",
+        items: [
+          "Leases: Month to month.",
+          "Management: The owner manages the property today.",
+          "Utilities: City water and sewer, with individual water heaters.",
+          "Flood plain: Listed as not in a flood plain.",
+          "HOA dues: None.",
+          "Financing: The seller will consider cash or conventional offers.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Run your own numbers",
+      },
+      {
+        type: "paragraph",
+        text: "Ask for the current rent roll, the leases and a year of actual expenses, including which bills the owner pays. Confirm with the city how the property is zoned and that three units are allowed. Then compare the real net income with the price.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "See all three units",
+      },
+      {
+        type: "paragraph",
+        text: "Call to schedule a private showing. Some units may be occupied, so please do not stop by unannounced.",
+      },
+      {
+        type: "contact",
+        name: "Jenna Pearce, Grit Real Estate LLC",
+        phone: "785-218-8577",
+        email: "RealEstateGrit@gmail.com",
+        mls: "2632623",
+      },
+      {
+        type: "disclaimer",
+        text: "Price and availability may change. Buyer to verify all information, including income, expenses, leases, zoning, square footage and lot size.",
+      },
+    ],
+  },
   {
     slug: "overbrook-farmhouse-5-acres-or-10",
     title: "One Overbrook Farmhouse, Two Ways to Buy It: 5 Acres or 10",
