@@ -38,6 +38,125 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "1905-two-story-downtown-garnett-ks-601-e-4th-ave",
+    title: "A 1905 Two-Story on a Corner Lot Near Downtown Garnett",
+    excerpt: "Updated 1905 two-story in Garnett, KS with 3 beds, 2 baths, upstairs laundry and a detached two-car garage on a corner lot. $160,000.",
+    coverImage: "/images/blog/garnett-two-story-exterior.jpg",
+    date: "December 29, 2026",
+    author: {
+      name: "Jenna Pearce",
+      role: "Broker | Founder",
+      image: "/agents/jenna_v2.jpg",
+      slug: "jenna-pearce",
+    },
+    readTime: "2 min read",
+    tags: ["Featured Listings", "Garnett, KS", "Residential"],
+    content: [
+      {
+        type: "paragraph",
+        text: "The laundry room is upstairs, next to the bedrooms. In a house built in 1905, that is a rare convenience.",
+      },
+      {
+        type: "paragraph",
+        text: "601 E 4th Avenue is a three-bedroom, two-bath home with 1,984 square feet, close to downtown Garnett. It is listed at $160,000.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Old character, fresh surfaces",
+      },
+      {
+        type: "paragraph",
+        text: "Warm wood trim runs through the house against freshly painted white walls. Flooring includes wood, luxury vinyl plank and tile. There is a formal dining room, and the large kitchen has space to cook and gather.",
+      },
+      {
+        type: "paragraph",
+        text: "All three bedrooms are upstairs, and they are generously sized.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/garnett-two-story-dining.jpg",
+        alt: "Formal dining room at 601 E 4th Avenue in Garnett, KS featuring warm original wood trim, hardwood floors, and white walls",
+        caption: "Warm original wood trim, hardwood floors, and freshly painted white walls in the formal dining room.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Outside",
+      },
+      {
+        type: "paragraph",
+        text: "The home sits on a treed corner lot of about 11,200 square feet with a patio, partial privacy fencing and a shed. The detached two-car garage can handle parking, storage or a workshop.",
+      },
+      {
+        type: "gallery",
+        images: [
+          {
+            src: "/images/blog/garnett-two-story-garage.jpg",
+            alt: "Inside the detached two-car garage at 601 E 4th Avenue in Garnett, Kansas",
+            caption: "Spacious detached two-car garage for parking and storage.",
+          },
+          {
+            src: "/images/blog/garnett-two-story-workshop.jpg",
+            alt: "Dedicated workshop space with built-in workbench inside the detached garage",
+            caption: "Dedicated workshop space with built-in workbench.",
+          },
+        ],
+      },
+      {
+        type: "image",
+        src: "/images/blog/garnett-two-story-gameroom.jpg",
+        alt: "Finished bonus room with pool table inside the detached garage building at 601 E 4th Avenue",
+        caption: "Finished bonus space off the workshop, ideal for hobbies or a rec room.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What to know",
+      },
+      {
+        type: "list",
+        items: [
+          "Appliances listed: Refrigerator, gas range, washer and dryer.",
+          "Heating and cooling: The home does not have central air. Ask about the current heating and cooling setup when you schedule your showing.",
+          "Basement: Full, cellar style.",
+          "Utilities: City water and sewer.",
+          "HOA dues: None.",
+          "Financing: The seller will consider cash or conventional offers.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The neighborhood",
+      },
+      {
+        type: "paragraph",
+        text: "Garnett’s local shops and dining are minutes away. You get small-town living inside city limits, with a yard and a garage.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Come take a look",
+      },
+      {
+        type: "paragraph",
+        text: "Call to set up a showing and see how the updates and the original character work together.",
+      },
+      {
+        type: "contact",
+        name: "Jenna Pearce, Grit Real Estate LLC",
+        phone: "785-218-8577",
+        email: "RealEstateGrit@gmail.com",
+        mls: "2647986",
+      },
+      {
+        type: "disclaimer",
+        text: "Price and availability may change. Buyer to verify all information, including square footage, lot size, room dimensions and zoning.",
+      },
+    ],
+  },
+  {
     slug: "1930-farmhouse-8-7-acres-rantoul-ks-2403-vermont-rd",
     title: "A 1930 Farmhouse on 8.7 Creekside Acres Near Rantoul, Kansas",
     excerpt: "4-bed, 2-bath 1930 farmhouse on 8.7 acres with a creek on three sides near Rantoul, KS. Outbuildings, full basement, detached garage. $299,000.",
