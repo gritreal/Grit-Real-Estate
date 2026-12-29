@@ -33,6 +33,127 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "tjs-mainstreet-grill-overbrook-ks",
+    title: "Own TJ’s Mainstreet Grill in Overbrook: Building and Business Together",
+    excerpt: "TJ’s Mainstreet Grill in Overbrook, KS is for sale as a turnkey restaurant and bar, building and business included. $225,000, negotiable.",
+    coverImage: "/images/blog/tjs-mainstreet-grill-exterior.jpg",
+    date: "December 29, 2026",
+    author: {
+      name: "Jenna Pearce",
+      role: "Broker | Founder",
+      image: "/agents/jenna_v2.jpg",
+      slug: "jenna-pearce",
+    },
+    readTime: "2 min read",
+    tags: ["Featured Listings", "Overbrook, KS", "Commercial"],
+    content: [
+      {
+        type: "paragraph",
+        text: "Opening a restaurant usually means finding a space, building a kitchen and then waiting for customers. TJ’s Mainstreet Grill already has all three.",
+      },
+      {
+        type: "paragraph",
+        text: "The Overbrook restaurant and bar at 309 Maple Street is for sale as a turnkey operation, with the real estate and the business included. The asking price is $225,000. The price is negotiable, and the seller is motivated.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What the price includes",
+      },
+      {
+        type: "list",
+        items: [
+          "The building, with 4,465 total square feet",
+          "The operating business, its name and its goodwill",
+          "Furniture, fixtures and equipment",
+          "Inventory and signs",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "An established business",
+      },
+      {
+        type: "paragraph",
+        text: "TJ’s has a loyal local following, and regulars know it for the patty melt and prime rib. The business is offered as a profitable operation. Financials are available after you sign a nondisclosure agreement, so you can check the numbers yourself.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/tjs-mainstreet-grill-bar.jpg",
+        alt: "Interior bar and seating at TJ's Mainstreet Grill in Overbrook, Kansas",
+        caption: "The established bar area inside TJ’s Mainstreet Grill at 309 Maple Street.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The kitchen and dining room",
+      },
+      {
+        type: "paragraph",
+        text: "The full commercial kitchen includes a walk-in cooler, hood system, grill and fryers. Seating capacity is approximately 120.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/tjs-mainstreet-grill-dining.jpg",
+        alt: "Bar and dining room view inside TJ's Mainstreet Grill in Overbrook, KS",
+        caption: "Bar and dining room area with seating capacity for approximately 120 guests.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The location",
+      },
+      {
+        type: "paragraph",
+        text: "TJ’s is in the heart of Overbrook, just off US-56, within reach of both locals and highway travelers. The property is zoned C2 and has on-street parking.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Separate office space",
+      },
+      {
+        type: "paragraph",
+        text: "The building also includes separate office space, listed at about 600 square feet. Ask for the current lease terms and rental income.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Questions to ask",
+      },
+      {
+        type: "list",
+        items: [
+          "What do the last few years of financials show?",
+          "Which licenses and permits will you need to apply for in your own name?",
+          "What is the age and condition of the major equipment?",
+          "What transition help is available from the current owner?",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Take the next step",
+      },
+      {
+        type: "paragraph",
+        text: "This could suit an owner-operator who wants a running start, or an investor who wants the building and the business together. Tours are by appointment, so please call instead of asking the staff.",
+      },
+      {
+        type: "contact",
+        name: "Jenna Pearce, Grit Real Estate LLC",
+        phone: "785-218-8577",
+        email: "RealEstateGrit@gmail.com",
+        mls: "2627166",
+      },
+      {
+        type: "disclaimer",
+        text: "Price and availability may change. Buyer to verify all information, including financials, square footage, lease terms, zoning, licensing and included items.",
+      },
+    ],
+  },
+  {
     slug: "updated-ottawa-triplex-417-w-2nd-st",
     title: "An Updated Ottawa Triplex: Rent All Three Units, or Live in One",
     excerpt: "Updated triplex at 417 W 2nd St in Ottawa, KS. One 3-bed unit, two 1-bed units, shared laundry and a corner lot. $242,000.",
