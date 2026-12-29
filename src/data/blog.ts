@@ -38,6 +38,106 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "10-acres-western-johnson-county-151st-evening-star",
+    title: "10 Acres in Western Johnson County With a Pond, a Horse Barn and Room to Build",
+    excerpt: "Build on about 10 acres at 151st St and Evening Star Rd in Johnson County, KS. Pond, natural spring and four-stall horse barn. $320,000.",
+    coverImage: "/images/blog/joco-10-acres-aerial.jpg",
+    date: "December 29, 2026",
+    author: {
+      name: "Jenna Pearce",
+      role: "Broker | Founder",
+      image: "/agents/jenna_v2.jpg",
+      slug: "jenna-pearce",
+    },
+    readTime: "2 min read",
+    tags: ["Featured Listings", "Johnson County, KS", "Land & Acreage"],
+    content: [
+      {
+        type: "paragraph",
+        text: "Most building sites start as an empty field. This one already has a pond, mature trees, fencing and a four-stall horse barn.",
+      },
+      {
+        type: "paragraph",
+        text: "The property sits at the corner of 151st Street and Evening Star Road, just off hard-surface roads and outside city limits. It is listed at $320,000.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The land",
+      },
+      {
+        type: "paragraph",
+        text: "The roughly 10 acres mix open ground with mature trees, so you can weigh a sunny homesite against a sheltered one. There is a small pond and a natural spring. The land is in agricultural use today, with hay and horses both listed.",
+      },
+      {
+        type: "gallery",
+        images: [
+          {
+            src: "/images/blog/joco-10-acres-barn.jpg",
+            alt: "Four-stall horse barn with pipe-fenced runs surrounded by mature trees on 10 acres in western Johnson County, KS",
+            caption: "Four-stall horse barn with fenced runs already in place.",
+          },
+          {
+            src: "/images/blog/joco-10-acres-pond.jpg",
+            alt: "Aerial view of the tree-lined pond and green pasture at 151st Street and Evening Star Road",
+            caption: "Tree-lined pond and fenced pasture on the roughly 10-acre tract.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What to know before you build",
+      },
+      {
+        type: "list",
+        items: [
+          "Utilities: Electric and rural water are at the road. Neither is connected to a homesite yet, so ask the water district about meter availability and cost.",
+          "Sewer: There is no sewer service. Plan on a private system.",
+          "Road: Gravel, publicly maintained.",
+          "Survey: The parcel has not been surveyed, and the acreage is an estimate.",
+          "Flood plain: Listed as not in a flood plain.",
+          "Schools: Gardner Edgerton district.",
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The location",
+      },
+      {
+        type: "paragraph",
+        text: "You get a country setting with a workable drive to Lawrence, Topeka or Kansas City. If you have been trying to keep horses at home without giving up your job in town, put this one on your list.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/joco-10-acres-pasture.jpg",
+        alt: "Aerial view of the corner of 151st Street and Evening Star Road showing open green pasture and mature trees in Johnson County, KS",
+        caption: "Corner of 151st Street and Evening Star Road with open pasture and mature treeline.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Walk it in person",
+      },
+      {
+        type: "paragraph",
+        text: "Photos flatten land. Call before you visit, and please walk the property instead of driving on it.",
+      },
+      {
+        type: "contact",
+        name: "Jenna Pearce, Grit Real Estate LLC",
+        phone: "785-218-8577",
+        email: "RealEstateGrit@gmail.com",
+        mls: "2647049",
+      },
+      {
+        type: "disclaimer",
+        text: "Price and availability may change. Buyer to verify all information, including acreage, property lines, zoning, restrictions and utilities.",
+      },
+    ],
+  },
+  {
     slug: "truman-lake-home-warsaw-mo-29662-hwy-uu",
     title: "A Truman Lake Home Near Warsaw, Ready for Your Finishing Touches",
     excerpt: "4-bed, 3-bath home built in 2021 near Truman Lake in Warsaw, MO. Walk-out basement, in-floor heat, three-car garage. $500,000.",
