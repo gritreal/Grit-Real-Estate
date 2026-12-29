@@ -38,6 +38,133 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "truman-lake-home-warsaw-mo-29662-hwy-uu",
+    title: "A Truman Lake Home Near Warsaw, Ready for Your Finishing Touches",
+    excerpt: "4-bed, 3-bath home built in 2021 near Truman Lake in Warsaw, MO. Walk-out basement, in-floor heat, three-car garage. $500,000.",
+    coverImage: "/images/blog/truman-lake-home-front.jpg",
+    date: "December 29, 2026",
+    author: {
+      name: "Jenna Pearce",
+      role: "Broker | Founder",
+      image: "/agents/jenna_v2.jpg",
+      slug: "jenna-pearce",
+    },
+    readTime: "2 min read",
+    tags: ["Featured Listings", "Warsaw, MO", "Lakefront & Lake View"],
+    content: [
+      {
+        type: "paragraph",
+        text: "This house is not finished, and that is the opportunity. The big work is done, and the final touches are yours to choose.",
+      },
+      {
+        type: "paragraph",
+        text: "Built in 2021, 29662 Highway UU has four bedrooms, three full baths and roughly 4,000 square feet. It is listed at $500,000.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Close to the water",
+      },
+      {
+        type: "paragraph",
+        text: "The lot is a little over half an acre and backs to Corps of Engineers land. A short walk takes you to a quiet cove and the water’s edge. The marina is about 1.5 miles away, and there is room to park a boat or RV at home.",
+      },
+      {
+        type: "gallery",
+        images: [
+          {
+            src: "/images/blog/truman-lake-aerial.jpg",
+            alt: "Aerial view of 29662 Highway UU overlooking Truman Lake near Warsaw, Missouri",
+            caption: "Expansive aerial view of the home and Truman Lake just minutes from the marina.",
+          },
+          {
+            src: "/images/blog/truman-lake-lot-cove.jpg",
+            alt: "Top-down aerial highlighting the half-acre lot backing to Corps of Engineers land and the quiet cove",
+            caption: "The half-acre lot backs to Corps of Engineers land, a short walk from a quiet cove.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What is already in place",
+      },
+      {
+        type: "list",
+        items: [
+          "Hydronic in-floor heat on the lower level and in the upstairs main living area",
+          "Two-stage, dual-fuel heat pump",
+          "On-demand water heater",
+          "Floor insulation for sound control",
+          "Custom cabinets and a kitchen island",
+          "Full walk-out basement with a bedroom",
+          "Storm shelter and safe room on the lower level",
+          "Attached three-car garage",
+          "Deck, porch and covered patio",
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          {
+            src: "/images/blog/truman-lake-kitchen.jpg",
+            alt: "Custom wood cabinets, granite kitchen island, and open living area at 29662 Highway UU",
+            caption: "Custom wood cabinetry and oversized kitchen island already installed.",
+          },
+          {
+            src: "/images/blog/truman-lake-lakeview-windows.jpg",
+            alt: "Wall of picture windows overlooking Truman Lake from inside the home",
+            caption: "Panoramic Truman Lake views from the main living area windows.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What is left for you",
+      },
+      {
+        type: "paragraph",
+        text: "Bring your own ideas for the finishes. Walk through with a contractor, or a careful eye, and price the remaining work before you write an offer. If you plan to finance, ask your lender early how they treat a home that still needs finishing.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/truman-lake-rear-exterior.jpg",
+        alt: "Rear exterior of 29662 Highway UU showing the full walk-out basement, covered deck, and exterior ready for finishing touches",
+        caption: "Full walk-out lower level, deck, and expansive lake-facing windows ready for your finishing touches.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The practical details",
+      },
+      {
+        type: "paragraph",
+        text: "The home has rural water and a septic system. It sits on a paved, publicly maintained road, has no HOA dues and is listed as not in a flood plain.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "See it for yourself",
+      },
+      {
+        type: "paragraph",
+        text: "Showings are by appointment. Come see the house, then walk down to the cove.",
+      },
+      {
+        type: "contact",
+        name: "Jenna Pearce, Grit Real Estate LLC",
+        phone: "785-218-8577",
+        email: "RealEstateGrit@gmail.com",
+        mls: "2653320",
+      },
+      {
+        type: "disclaimer",
+        text: "Price and availability may change. Buyer to verify all information, including square footage, lot size, property lines, restrictions and lake access.",
+      },
+    ],
+  },
+  {
     slug: "10-wooded-acres-barnett-missouri-16426-grace-rd",
     title: "10 Wooded Acres Near Barnett, Missouri for Hunting, Camping or Going Off-Grid",
     excerpt: "About 10.13 wooded acres near Barnett, MO, within reach of Lake of the Ozarks. No listed restrictions. $60,000.",
