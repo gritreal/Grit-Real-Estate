@@ -1,5 +1,5 @@
 export interface BlogBlock {
-  type: "paragraph" | "heading" | "list" | "table" | "image" | "contact" | "disclaimer";
+  type: "paragraph" | "heading" | "list" | "table" | "image" | "gallery" | "contact" | "disclaimer";
   text?: string;
   level?: 2 | 3;
   items?: string[];
@@ -8,6 +8,11 @@ export interface BlogBlock {
   src?: string;
   alt?: string;
   caption?: string;
+  images?: {
+    src: string;
+    alt: string;
+    caption?: string;
+  }[];
   name?: string;
   phone?: string;
   email?: string;
@@ -32,6 +37,131 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: "10-wooded-acres-barnett-missouri-16426-grace-rd",
+    title: "10 Wooded Acres Near Barnett, Missouri for Hunting, Camping or Going Off-Grid",
+    excerpt: "About 10.13 wooded acres near Barnett, MO, within reach of Lake of the Ozarks. No listed restrictions. $60,000.",
+    coverImage: "/images/blog/barnett-acres-canopy.jpg",
+    date: "December 29, 2026",
+    author: {
+      name: "Jenna Pearce",
+      role: "Broker | Founder",
+      image: "/agents/jenna_v2.jpg",
+      slug: "jenna-pearce",
+    },
+    readTime: "2 min read",
+    tags: ["Featured Listings", "Barnett, MO", "Land & Acreage"],
+    content: [
+      {
+        type: "paragraph",
+        text: "There is no power, no sewer and no road frontage here. For the right buyer, that is the point.",
+      },
+      {
+        type: "paragraph",
+        text: "This tract at 16426 Grace Road covers about 10.13 wooded acres in Morgan County. It is listed at $60,000, or roughly $5,900 an acre.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "The land",
+      },
+      {
+        type: "paragraph",
+        text: "Expect mature timber, abundant wildlife and a secluded feel. There are no buildings on the property, and no covenants or restrictions are listed. Nearby towns and Lake of the Ozarks amenities are within a reasonable drive.",
+      },
+      {
+        type: "image",
+        src: "/images/blog/barnett-acres-trail.jpg",
+        alt: "Wooded ridge and leaf-covered trail through mature oak timber at 16426 Grace Road near Barnett, MO",
+        caption: "Mature hardwood timber and quiet wooded ridge at 16426 Grace Road.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Ways to use it",
+      },
+      {
+        type: "list",
+        items: [
+          "A hunting retreat",
+          "A weekend camping spot",
+          "An off-grid setup",
+          "A future homesite, once you have confirmed utilities and access",
+          "A long-term land holding",
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          {
+            src: "/images/blog/barnett-acres-aerial.jpg",
+            alt: "Top-down aerial view of the secluded wooded clearing near Barnett, Missouri",
+            caption: "Top-down aerial view of the secluded clearing tucked inside the timber.",
+          },
+          {
+            src: "/images/blog/barnett-acres-timber.jpg",
+            alt: "Elevated view of mature hardwood trees and evergreens on the 10.13-acre Morgan County tract",
+            caption: "Open hardwood understory and natural wildlife cover across the tract.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Do this homework first",
+      },
+      {
+        type: "list",
+        items: [
+          "Access: You reach the property by easement. Read the recorded easement and confirm it covers how you plan to use the land, including construction traffic and utility lines.",
+          "Well: The listing describes a well already in place. Verify its condition, output and water quality.",
+          "Power and sewer: Neither is in place. Price out solar or a line extension, and a septic system.",
+          "Internet: No provider is listed.",
+          "Survey: There is no survey, so the acreage and boundaries are approximate.",
+          "Zoning: Listed as residential.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Annual taxes were listed at $117 for 2025.",
+      },
+      {
+        type: "gallery",
+        images: [
+          {
+            src: "/images/blog/barnett-acres-well.jpg",
+            alt: "Existing hand-pump well located on the wooded property near Barnett, MO",
+            caption: "Existing well setup on the property.",
+          },
+          {
+            src: "/images/blog/barnett-acres-ridge.jpg",
+            alt: "Wooded hillside with mature oaks and cedars in Morgan County, Missouri",
+            caption: "Secluded timbered slope with mature oak and cedar trees.",
+          },
+        ],
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Walk the property",
+      },
+      {
+        type: "paragraph",
+        text: "Ten wooded acres look much the same in every photo. Call to arrange a visit and get directions to the easement.",
+      },
+      {
+        type: "contact",
+        name: "Jenna Pearce, Grit Real Estate LLC",
+        phone: "785-218-8577",
+        email: "RealEstateGrit@gmail.com",
+        mls: "3586791",
+      },
+      {
+        type: "disclaimer",
+        text: "Price and availability may change. Buyer to verify all information, including acreage, access, well, zoning, restrictions and utilities.",
+      },
+    ],
+  },
   {
     slug: "tjs-mainstreet-grill-overbrook-ks",
     title: "Own TJ’s Mainstreet Grill in Overbrook: Building and Business Together",

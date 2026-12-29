@@ -254,6 +254,32 @@ export default async function BlogPostPage({ params }: PageProps) {
                       )}
                     </figure>
                   );
+                case "gallery":
+                  if (!block.images || block.images.length === 0) return null;
+                  return (
+                    <div
+                      key={index}
+                      className="my-8 grid grid-cols-1 sm:grid-cols-2 gap-4"
+                    >
+                      {block.images.map((img, imgIdx) => (
+                        <figure key={imgIdx} className="m-0">
+                          <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden shadow-md border border-brand-bg dark:border-brand-secondary/15">
+                            <Image
+                              src={img.src}
+                              alt={img.alt}
+                              fill
+                              className="object-cover"
+                            />
+                          </div>
+                          {img.caption && (
+                            <figcaption className="mt-2 text-xs text-center text-brand-text/60 dark:text-white/60">
+                              {img.caption}
+                            </figcaption>
+                          )}
+                        </figure>
+                      ))}
+                    </div>
+                  );
                 case "contact":
                   return (
                     <div
